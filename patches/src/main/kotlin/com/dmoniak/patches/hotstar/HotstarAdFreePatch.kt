@@ -210,283 +210,108 @@ fun BytecodePatchContext.executeHotstarAdFreeLogic(logger: Logger) {
         logger.warning("[Hotstar AdBlock] PlayerWidgetLiveStreamAdDataHasSgaiConfigFingerprint failed: ${e.message}")
     }
 
+    // 6b. Disable the custom SCTE-35 live ad pipeline at its source. The live player
+    // only instantiates CustomScteEventScheduler/HlsCustomScteResolver when
+    // PlayerConfig.customScteEventPrefixes is non-empty; forcing an empty set here
+    // stops server-side live ad insertion without pinning obfuscated owners.
+    try {
+        replaceMethod(
+            PlayerConfigCustomSctePrefixesFingerprint.method,
+            registerCount = 2,
+            smaliCode = """
+                new-instance v1, Ljava/util/HashSet;
+                invoke-direct {v1}, Ljava/util/HashSet;-><init>()V
+                return-object v1
+            """.trimIndent()
+        )
+        logger.info("[Hotstar AdBlock] Disabled custom SCTE live-ad pipeline (empty prefixes)")
+    } catch (e: Exception) {
+        logger.warning("[Hotstar AdBlock] PlayerConfigCustomSctePrefixesFingerprint failed: ${e.message}")
+    }
+
     // 7. Comprehensive Google IMA SDK & FreeWheel suppression
     var hookedPoints = executeComprehensiveAdBlock(logger, "JioHotstar")
 
-    // 8. Enhanced Live-Stream SCTE-35 & SGAI Ad-Filler Neutralization
-    // Surgical hooks for:
-    // - CustomScteEventScheduler (Media3 & ExoPlayer2): disables live ad event scheduling & cue evaluation
-    // - HlsCustomScteResolver: neutralizes SCTE-35 cue queueing
-    // - AdFillerConfigsRepository: suppresses network fetching of filler ad configs
-    // - AdFillerConfigsLocalDataSource: suppresses reading/writing local cached filler ads
-    // - AdFillerConfigsJsonParser & AdFillerMediaConfigsDTO: returns empty filler media mapping
+    // 8. Live SCTE-35 / SGAI pipeline: exact class + method rewrites only.
+    // The previous implementation classified a class by scanning every instruction of
+    // every method for a subsystem name, then rewrote every method whose signature
+    // merely looked like a candidate. That can hit unrelated code on a future build.
+    // Every target below is pinned to the exact owner/method/descriptor pair observed
+    // in JioHotstar 26.10.26.0, and a miss is logged instead of guessed.
+    val appliedLiveAdTargets = mutableSetOf<String>()
     classDefForEach { classDef ->
-        val type = classDef.type
-        val tl = type.lowercase()
-        if (!tl.startsWith("landroidx/") && !tl.startsWith("lkotlin/") && !tl.startsWith("ljava/")) {
+        val targets = hotstarLiveAdTargets.filter { it.owner == classDef.type }
+        if (targets.isNotEmpty()) {
             val mutableClass by lazy { mutableClassDefBy(classDef) }
-
-            var isCustomScteScheduler = false
-            var isHlsCustomScteResolver = false
-            var isAdFillerRepo = false
-            var isAdFillerLocal = false
-            var isAdFillerParser = false
-
-            for (method in classDef.methods) {
-                val impl = method.implementation ?: continue
-                for (ins in impl.instructions) {
-                    val insStr = ins.toString()
-                    if (insStr.contains("CustomScteEventScheduler")) isCustomScteScheduler = true
-                    if (insStr.contains("HlsCustomScteResolver")) isHlsCustomScteResolver = true
-                    if (insStr.contains("AdFillerConfigsRepository")) isAdFillerRepo = true
-                    if (insStr.contains("AdFillerConfigsLocalDataSource")) isAdFillerLocal = true
-                    if (insStr.contains("FILLER_TYPES") || insStr.contains("AdFillerMediaConfigsDTO")) isAdFillerParser = true
-                }
-            }
-
-            // 8.1 CustomScteEventScheduler: neutralize scheduling and firing of live ad breaks
-            if (isCustomScteScheduler) {
-                for (method in classDef.methods.toList()) {
-                    if (method.implementation == null) continue
-                    val pTypes = method.parameterTypes
-                    val retType = method.returnType
-
-                    if ((pTypes.size == 1 && pTypes[0].toString() == "Ljava/lang/String;" && retType == "V") ||
-                        (pTypes.isEmpty() && retType == "V" && (method.name == "c" || method.name == "f0"))
-                    ) {
-                        try {
-                            mutableClass.replaceMethod(
-                                method,
-                                registerCount = 2,
-                                smaliCode = "return-void",
-                            )
-                            hookedPoints++
-                            logger.info("[Hotstar LiveAd] Neutralized CustomScteEventScheduler.${method.name} in ${classDef.type}")
-                        } catch (e: Exception) {
-                            logger.fine("[Hotstar LiveAd] Skip scheduler hook: ${e.message}")
-                        }
-                    }
-                }
-            }
-
-            // 8.2 HlsCustomScteResolver: neutralize SCTE-35 cue tag enqueuing
-            if (isHlsCustomScteResolver) {
-                for (method in classDef.methods.toList()) {
-                    if (method.implementation == null) continue
-                    val pTypes = method.parameterTypes
-                    val retType = method.returnType
-
-                    if (pTypes.size == 2 && pTypes[0].toString() == "J" && pTypes[1].toString() == "Ljava/lang/String;" && retType == "V") {
-                        try {
-                            mutableClass.replaceMethod(
-                                method,
-                                registerCount = 3,
-                                smaliCode = "return-void",
-                            )
-                            hookedPoints++
-                            logger.info("[Hotstar LiveAd] Neutralized HlsCustomScteResolver.${method.name} in ${classDef.type}")
-                        } catch (e: Exception) {
-                            logger.fine("[Hotstar LiveAd] Skip resolver hook: ${e.message}")
-                        }
-                    }
-                }
-            }
-
-            // 8.3 AdFillerConfigsRepository: suppress network fetching of filler ads
-            if (isAdFillerRepo) {
-                for (method in classDef.methods.toList()) {
-                    if (method.implementation == null) continue
-                    val pTypes = method.parameterTypes
-                    val retType = method.returnType
-
-                    if (pTypes.size == 2 && pTypes[0].toString() == "Ljava/lang/String;" && retType == "Ljava/lang/Object;") {
-                        try {
-                            mutableClass.replaceMethod(
-                                method,
-                                registerCount = 2,
-                                smaliCode = """
-                                    sget-object v0, Lkotlin/Unit;->a:Lkotlin/Unit;
-                                    return-object v0
-                                """.trimIndent(),
-                            )
-                            hookedPoints++
-                            logger.info("[Hotstar LiveAd] Neutralized AdFillerConfigsRepository.${method.name} in ${classDef.type}")
-                        } catch (e: Exception) {
-                            logger.fine("[Hotstar LiveAd] Skip repo hook: ${e.message}")
-                        }
-                    }
-                }
-            }
-
-            // 8.4 AdFillerConfigsLocalDataSource: suppress reading/writing cached filler ads
-            if (isAdFillerLocal) {
-                for (method in classDef.methods.toList()) {
-                    if (method.implementation == null) continue
-                    val pTypes = method.parameterTypes
-                    val retType = method.returnType
-
-                    if (pTypes.size == 1 && retType == "Ljava/lang/String;") {
-                        try {
-                            mutableClass.replaceMethod(
-                                method,
-                                registerCount = 2,
-                                smaliCode = """
-                                    const/4 v0, 0x0
-                                    return-object v0
-                                """.trimIndent(),
-                            )
-                            hookedPoints++
-                            logger.info("[Hotstar LiveAd] Neutralized AdFillerConfigsLocalDataSource.${method.name} (read)")
-                        } catch (e: Exception) {
-                            logger.fine("[Hotstar LiveAd] Skip local read hook: ${e.message}")
-                        }
-                    }
-
-                    if (pTypes.size == 2 && pTypes[0].toString() == "Ljava/lang/String;" && retType == "Ljava/lang/Object;") {
-                        try {
-                            mutableClass.replaceMethod(
-                                method,
-                                registerCount = 2,
-                                smaliCode = """
-                                    sget-object v0, Lkotlin/Unit;->a:Lkotlin/Unit;
-                                    return-object v0
-                                """.trimIndent(),
-                            )
-                            hookedPoints++
-                            logger.info("[Hotstar LiveAd] Neutralized AdFillerConfigsLocalDataSource.${method.name} (write)")
-                        } catch (e: Exception) {
-                            logger.fine("[Hotstar LiveAd] Skip local write hook: ${e.message}")
-                        }
-                    }
-                }
-            }
-
-            // 8.5 AdFillerConfigsJsonParser: return empty filler config mapping
-            if (isAdFillerParser) {
-                for (method in classDef.methods.toList()) {
-                    if (method.implementation == null) continue
-                    val pTypes = method.parameterTypes
-                    val retType = method.returnType
-
-                    if (pTypes.size == 1 && pTypes[0].toString() == "Ljava/lang/String;" && retType.startsWith("LFe/")) {
-                        try {
-                            mutableClass.replaceMethod(
-                                method,
-                                registerCount = 3,
-                                smaliCode = """
-                                    new-instance v0, $retType
-                                    invoke-static {}, Lkotlin/collections/MapsKt;->emptyMap()Ljava/util/Map;
-                                    move-result-object v1
-                                    invoke-static {}, Lkotlin/collections/MapsKt;->emptyMap()Ljava/util/Map;
-                                    move-result-object v2
-                                    invoke-direct {v0, v1, v2}, $retType-><init>(Ljava/util/Map;Ljava/util/Map;)V
-                                    return-object v0
-                                """.trimIndent(),
-                            )
-                            hookedPoints++
-                            logger.info("[Hotstar LiveAd] Neutralized AdFillerConfigsJsonParser.${method.name} in ${classDef.type}")
-                        } catch (e: Exception) {
-                            logger.fine("[Hotstar LiveAd] Skip parser hook: ${e.message}")
-                        }
-                    }
+            for (method in classDef.methods.toList()) {
+                val methodDescriptor = "(" + method.parameterTypes.joinToString("") { pType -> pType.toString() } + ")" + method.returnType
+                val target = targets.firstOrNull { it.name == method.name && it.descriptor == methodDescriptor } ?: continue
+                try {
+                    mutableClass.replaceMethod(
+                        method,
+                        registerCount = target.registerCount,
+                        smaliCode = target.smaliCode,
+                    )
+                    appliedLiveAdTargets += target.id
+                    hookedPoints++
+                    logger.info("[Hotstar LiveAd] ${target.label} ${target.id} result=APPLIED")
+                } catch (e: Exception) {
+                    logger.warning("[Hotstar LiveAd] Failed ${target.label} (${classDef.type}->${method.name}): ${e.message}")
                 }
             }
         }
     }
+    hotstarLiveAdTargets
+        .filterNot { it.id in appliedLiveAdTargets }
+        .forEach { logger.warning("[Hotstar LiveAd] No match for ${it.label} (${it.id}) - class layout may have changed") }
 
-    // 9. Generic heuristics for any remaining ad widgets & state getters
+    // 9. Narrow ad-UI fallback, limited to Hotstar's own ad packages.
+    // Subscription and entitlement getters (isAdFree, hasAdFreeSubscription, ...) are
+    // deliberately not touched: they describe the account's actual plan, so rewriting
+    // them would change entitlement state instead of only blocking ads.
+    var adStateHooks = 0
     classDefForEach { classDef ->
         val type = classDef.type
         val tl = type.lowercase()
-        if (!tl.startsWith("landroidx/") && !tl.startsWith("lkotlin/") && !tl.startsWith("ljava/")) {
+        val isHotstarAdPackage = tl.startsWith("lcom/hotstar/") &&
+            (tl.contains("/ads/") || tl.contains("/ad/") || tl.contains("/adserver/"))
+        if (isHotstarAdPackage) {
             val mutableClass by lazy { mutableClassDefBy(classDef) }
-            val isAdRelated = tl.contains("ad") || tl.contains("ads") || tl.contains("preroll") ||
-                    tl.contains("midroll") || tl.contains("adpod") || tl.contains("freewheel") ||
-                    tl.contains("interactivemedia") || tl.contains("sponsored") || tl.contains("videoplayer")
+            for (method in classDef.methods.toList()) {
+                if (method.implementation == null) continue
+                if (AccessFlags.STATIC.isSet(method.accessFlags)) continue
 
-            if (isAdRelated) {
-                for (method in classDef.methods.toList()) {
-                    if (method.implementation == null) continue
-                    val isStatic = AccessFlags.STATIC.isSet(method.accessFlags)
-                    val mName = method.name.lowercase()
-                    val retType = method.returnType
+                val mName = method.name.lowercase()
+                val retType = method.returnType
+                val isStateGetter = retType == "Z" && mName in hotstarAdStateGetters
+                val isAdTrigger = retType == "V" && mName in hotstarAdTriggers
+                if (!isStateGetter && !isAdTrigger) continue
 
-                    val isAdFreeCheck = !isStatic && (
-                        mName == "isadfree" ||
-                        mName == "isadfreeuser" ||
-                        mName == "hasadfreeexperience" ||
-                        mName == "hasadfreesubscription"
-                    ) && retType == "Z"
-
-                    if (isAdFreeCheck) {
-                        try {
-                            mutableClass.replaceMethod(
-                                method,
-                                registerCount = 2,
-                                smaliCode = """
-                                    const/4 v0, 0x1
-                                    return v0
-                                """.trimIndent()
-                            )
-                            hookedPoints++
-                        } catch (e: Exception) {}
-                    }
-
-                    val isAdStatusCheck = !isStatic && (
-                        mName == "isad" ||
-                        mName == "isadplaying" ||
-                        mName == "isadshowing" ||
-                        mName == "isliveadplaying" ||
-                        mName == "isadbreakplaying" ||
-                        mName == "shouldshowads" ||
-                        mName == "shouldplayad" ||
-                        mName == "canplayad" ||
-                        mName == "hasad" ||
-                        mName == "hasadpod" ||
-                        mName == "hasadbreak" ||
-                        mName == "isadsupported"
-                    ) && retType == "Z"
-
-                    if (isAdStatusCheck) {
-                        try {
-                            mutableClass.replaceMethod(
-                                method,
-                                registerCount = 2,
-                                smaliCode = """
-                                    const/4 v0, 0x0
-                                    return v0
-                                """.trimIndent()
-                            )
-                            hookedPoints++
-                        } catch (e: Exception) {}
-                    }
-
-                    val isAdTrigger = !isStatic && (
-                        mName == "loadad" ||
-                        mName == "showad" ||
-                        mName == "playad" ||
-                        mName == "schedulead" ||
-                        mName == "requestadpod" ||
-                        mName == "requestads" ||
-                        mName == "submitrequest" ||
-                        mName == "startadplayback" ||
-                        mName == "onadbreakstarted"
-                    ) && retType == "V"
-
-                    if (isAdTrigger) {
-                        try {
-                            mutableClass.replaceMethod(
-                                method,
-                                registerCount = 2,
-                                smaliCode = "return-void"
-                            )
-                            hookedPoints++
-                        } catch (e: Exception) {}
-                    }
+                val smaliCode = if (isStateGetter) {
+                    """
+                    const/4 v0, 0x0
+                    return v0
+                    """.trimIndent()
+                } else {
+                    "return-void"
+                }
+                try {
+                    mutableClass.replaceMethod(method, registerCount = 2, smaliCode = smaliCode)
+                    adStateHooks++
+                    logger.info("[Hotstar AdUI] ${classDef.type}->${method.name}")
+                } catch (e: Exception) {
+                    logger.warning("[Hotstar AdUI] Failed ${classDef.type}->${method.name}: ${e.message}")
                 }
             }
         }
     }
+    if (adStateHooks == 0) {
+        logger.warning("[Hotstar AdUI] No ad-state getter matched inside com.hotstar ad packages")
+    }
 
-    logger.info("[Hotstar AdBlock] Patch completed with $hookedPoints total hooks.")
+    logger.info(
+        "[Hotstar AdBlock] Completed: $hookedPoints shared IMA/live hook(s), " +
+            "${appliedLiveAdTargets.size}/${hotstarLiveAdTargets.size} exact live-ad target(s), " +
+            "$adStateHooks ad-state hook(s)."
+    )
 }

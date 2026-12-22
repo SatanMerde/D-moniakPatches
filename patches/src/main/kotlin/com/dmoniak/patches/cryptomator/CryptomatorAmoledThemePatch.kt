@@ -30,52 +30,24 @@ fun BytecodePatchContext.executeCryptomatorAmoledThemeLogic(logger: Logger) {
         if (!tl.contains("androidx") && !tl.contains("com/google")) {
             val mutableClass by lazy { mutableClassDefBy(classDef) }
 
-        // 1. SharedPreferencesHandler: Force screenStyleMode -> 2 (MODE_NIGHT_YES)
-        if (type.contains("SharedPreferencesHandler")) {
-            for (method in classDef.methods.toList()) {
-                val mName = method.name
-                if ((mName == "getScreenStyleMode" || mName == "screenStyleMode") && method.returnType == "I") {
-                    try {
-                        mutableClass.replaceMethod(
-                            method,
-                            smaliCode = """
-                            const/4 v0, 0x2
-                            return v0
-                            """.trimIndent()
-                        )
-                        hookedPoints++
-                        logger.info("[Cryptomator Theme] Forced screenStyleMode -> MODE_NIGHT_YES (2)")
-                    } catch (e: Exception) {
-                        logger.fine("[Cryptomator Theme] Failed to hook ${method.name}: ${e.message}")
+            // SharedPreferencesHandler: force getScreenStyleMode -> 2 (MODE_NIGHT_YES)
+            if (type.contains("SharedPreferencesHandler")) {
+                for (method in classDef.methods.toList()) {
+                    if (method.name == "getScreenStyleMode" && method.returnType == "I") {
+                        try {
+                            mutableClass.replaceMethod(
+                                method,
+                                smaliCode = """
+                                const/4 v0, 0x2
+                                return v0
+                                """.trimIndent()
+                            )
+                            hookedPoints++
+                            logger.info("[Cryptomator Theme] Forced screenStyleMode -> MODE_NIGHT_YES (2)")
+                        } catch (e: Exception) {
+                            logger.fine("[Cryptomator Theme] Failed to hook ${method.name}: ${e.message}")
+                        }
                     }
-                }
-            }
-        }
-
-        // 2. Generic theme boolean checks
-        for (method in classDef.methods.toList()) {
-            if (method.implementation == null) continue
-            val mName = method.name.lowercase()
-            val retType = method.returnType
-
-            if ((
-                mName == "isdarktheme" ||
-                mName == "isdarkmode" ||
-                mName == "shouldusedarktheme" ||
-                mName == "isnightmode"
-            ) && retType == "Z") {
-                try {
-                    mutableClass.replaceMethod(
-                        method,
-                        smaliCode = """
-                        const/4 v0, 0x1
-                        return v0
-                        """.trimIndent()
-                    )
-                    hookedPoints++
-                    logger.info("[Cryptomator Theme] Forced dark mode in ${classDef.type}->${method.name}")
-                } catch (e: Exception) {
-                    logger.fine("[Cryptomator Theme] Failed to hook ${method.name}: ${e.message}")
                 }
             }
         }

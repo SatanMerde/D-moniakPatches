@@ -44,7 +44,7 @@ fun BytecodePatchContext.executeFCTVBlockAdsLogic(logger: Logger) {
                                 move-result-object v0
                                 check-cast v0, Lpa/b;
                                 if-eqz v0, :cond_shade
-                                iget-object v0, v0, Lpa/b;->l:Landroid/widget/FrameLayout;
+                                iget-object v0, v0, Lpa/b;->f18130l:Landroid/widget/FrameLayout;
                                 if-eqz v0, :cond_shade
                                 const/16 v1, 8
                                 invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
@@ -61,7 +61,7 @@ fun BytecodePatchContext.executeFCTVBlockAdsLogic(logger: Logger) {
                                 move-result-object v0
                                 check-cast v0, Ldb/d;
                                 if-eqz v0, :cond_shade
-                                iget-object v0, v0, Ldb/d;->c:Landroid/widget/FrameLayout;
+                                iget-object v0, v0, Ldb/d;->f13984c:Landroid/widget/FrameLayout;
                                 if-eqz v0, :cond_shade
                                 const/16 v1, 8
                                 invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V

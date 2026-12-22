@@ -786,7 +786,7 @@ object Constants {
         name = "FCTV33 (Mobile)",
         description = "FCTV33: Live Football & Sports Streaming (Mobile)",
         appIconColor = 0x1E88E5,
-        targets = listOf(AppTarget("3.0.323"))
+        targets = listOf(AppTarget("3.0.323"), AppTarget("3.0.322"))
     )
 
     val COMPATIBILITY_FCTV_TV = Compatibility(
@@ -794,7 +794,7 @@ object Constants {
         name = "FCTV33 (TV)",
         description = "FCTV33: Live Football & Sports Streaming (Android TV)",
         appIconColor = 0x1E88E5,
-        targets = listOf(AppTarget("3.0.323"))
+        targets = listOf(AppTarget("3.0.323"), AppTarget("3.0.322"))
     )
 
     val COMPATIBILITY_RBLIVE = Compatibility(
@@ -802,7 +802,7 @@ object Constants {
         name = "RBTV+ / RBLive (Mobile)",
         description = "RBTV+ / RBLive: Live Football & Sports Streaming (Mobile)",
         appIconColor = 0x1E88E5,
-        targets = listOf(AppTarget("3.0.323"))
+        targets = listOf(AppTarget("3.0.323"), AppTarget("3.0.322"))
     )
 
     val COMPATIBILITY_RBLIVE_TV = Compatibility(
@@ -810,7 +810,7 @@ object Constants {
         name = "RBTV+ / RBLive (TV)",
         description = "RBTV+ / RBLive: Live Football & Sports Streaming (Android TV)",
         appIconColor = 0x1E88E5,
-        targets = listOf(AppTarget("3.0.323"))
+        targets = listOf(AppTarget("3.0.323"), AppTarget("3.0.322"))
     )
 
     val COMPATIBILITY_FOSSIFY_PHONE = Compatibility(

@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.74.0-dev.1",
+  "version": "1.74.0-dev.2",
   "patches": [
     {
       "name": "120 FPS High Refresh Rate & Low Latency - Subway Surfers (Experimental)",
@@ -73,6 +73,33 @@
           "targets": [
             {
               "version": "43.2.1",
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "200% Volume Boost & Audio Gain - VLC (Experimental)",
+      "description": "⚠️ [Experimental / Untested] Unlocks 200% volume amplification (software preamp gain up to +12dB) for low-volume videos/audio and prevents volume ducking on notifications.",
+      "default": true,
+      "category": null,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "org.videolan.vlc",
+          "name": "VLC",
+          "description": "VLC for Android: Fast, Open-Source Media Player by VideoLAN",
+          "apkFileType": null,
+          "appIconColor": "#FF8800",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "3.7.2",
               "versionCodes": null,
               "isExperimental": true,
               "minSdk": null,
@@ -2308,6 +2335,33 @@
       "options": []
     },
     {
+      "name": "Background Playback & Universal PIP - VLC (Experimental)",
+      "description": "⚠️ [Experimental / Untested] Forces background audio playback and automatic Picture-in-Picture (PIP) for all videos and audio streams when switching apps or minimizing VLC.",
+      "default": true,
+      "category": null,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "org.videolan.vlc",
+          "name": "VLC",
+          "description": "VLC for Android: Fast, Open-Source Media Player by VideoLAN",
+          "apkFileType": null,
+          "appIconColor": "#FF8800",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "3.7.2",
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Block Ads & Commercials - Undercover",
       "description": "Strips interstitial video ads between rounds, banner ads in lobby and voting screens, and rewarded video gates by neutralizing ad SDK calls.",
       "default": true,
@@ -2929,6 +2983,13 @@
               "isExperimental": false,
               "minSdk": null,
               "description": null
+            },
+            {
+              "version": "3.0.322",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
             }
           ]
         },
@@ -2942,6 +3003,13 @@
           "targets": [
             {
               "version": "3.0.323",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "3.0.322",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -2963,6 +3031,13 @@
               "isExperimental": false,
               "minSdk": null,
               "description": null
+            },
+            {
+              "version": "3.0.322",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
             }
           ]
         },
@@ -2976,6 +3051,13 @@
           "targets": [
             {
               "version": "3.0.323",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "3.0.322",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -6251,6 +6333,13 @@
               "isExperimental": false,
               "minSdk": null,
               "description": null
+            },
+            {
+              "version": "3.0.322",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
             }
           ]
         },
@@ -6264,6 +6353,13 @@
           "targets": [
             {
               "version": "3.0.323",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "3.0.322",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -6285,6 +6381,13 @@
               "isExperimental": false,
               "minSdk": null,
               "description": null
+            },
+            {
+              "version": "3.0.322",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
             }
           ]
         },
@@ -6298,6 +6401,13 @@
           "targets": [
             {
               "version": "3.0.323",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "3.0.322",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -8400,6 +8510,33 @@
       "options": []
     },
     {
+      "name": "High Quality Audio Export and Audio Tools - Moises",
+      "description": "Bypasses client-side audio bitrate export caps (enabling 320kbps MP3 and WAV export options) and unlocks unlimited audio pitch shift, tempo changes, Smart Metronome, and chord detection in Moises (v2.72.0 recommended).",
+      "default": true,
+      "category": null,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "ai.moises",
+          "name": "Moises",
+          "description": "Moises: The Musician's App by Moises Systems Inc. (v2.72.0 recommended - v2.73+ protected by Google Play PairIP)",
+          "apkFileType": null,
+          "appIconColor": "#6C5CE7",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "2.72.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Import Shazam Library from CSV - Shazam (Experimental)",
       "description": "Unlocks client-side Shazam Library import/management so an exported CSV backup can restore a lost Library, and removes gates that block bulk adding. CSV parsing itself stays an app-side capability; this patch only enables the import path client-side.",
       "default": true,
@@ -9975,6 +10112,33 @@
           "targets": [
             {
               "version": "3.29.1",
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Pure AMOLED Dark Theme & Declutter - VLC (Experimental)",
+      "description": "⚠️ [Experimental / Untested] Forces a pitch-black AMOLED dark theme, hides tips and audio/video discovery clutter across the VLC player UI.",
+      "default": true,
+      "category": null,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "org.videolan.vlc",
+          "name": "VLC",
+          "description": "VLC for Android: Fast, Open-Source Media Player by VideoLAN",
+          "apkFileType": null,
+          "appIconColor": "#FF8800",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "3.7.2",
               "versionCodes": null,
               "isExperimental": true,
               "minSdk": null,
@@ -12659,6 +12823,13 @@
               "isExperimental": false,
               "minSdk": null,
               "description": null
+            },
+            {
+              "version": "3.0.322",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
             }
           ]
         },
@@ -12672,6 +12843,13 @@
           "targets": [
             {
               "version": "3.0.323",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "3.0.322",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -12693,6 +12871,13 @@
               "isExperimental": false,
               "minSdk": null,
               "description": null
+            },
+            {
+              "version": "3.0.322",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
             }
           ]
         },
@@ -12706,6 +12891,13 @@
           "targets": [
             {
               "version": "3.0.323",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "3.0.322",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,

@@ -13,13 +13,13 @@
     <img src="https://img.shields.io/github/stars/SatanMerde/D-moniakPatches?style=for-the-badge&logo=github&color=EAC54F" alt="GitHub Stars">
   </a>
   <a href="#-patches-list">
-    <img src="https://img.shields.io/badge/Patches-516-8A2BE2?style=for-the-badge&logo=android&logoColor=white" alt="Total Patches">
+    <img src="https://img.shields.io/badge/Patches-520-8A2BE2?style=for-the-badge&logo=android&logoColor=white" alt="Total Patches">
   </a>
   <a href="#-tested--functional-patches">
-    <img src="https://img.shields.io/badge/Functional-31-00C853?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Functional Patches">
+    <img src="https://img.shields.io/badge/Functional-32-00C853?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Functional Patches">
   </a>
   <a href="#-experimental-patches-vibe-coded">
-    <img src="https://img.shields.io/badge/Experimental-485-FFA000?style=for-the-badge&logo=probot&logoColor=white" alt="Experimental Patches">
+    <img src="https://img.shields.io/badge/Experimental-488-FFA000?style=for-the-badge&logo=probot&logoColor=white" alt="Experimental Patches">
   </a>
   <a href="#-patches-list">
     <img src="https://img.shields.io/badge/Supported_Apps-134-3388FF?style=for-the-badge&logo=googleplay&logoColor=white" alt="Supported Apps">
@@ -93,7 +93,7 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.74.0-dev.1](https://github.com/SatanMerde/D-moniakPatches/releases/tag/v1.74.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;**516 total patches** (31 tested & functional • 485 experimental)
+> **[v1.74.0-dev.2](https://github.com/SatanMerde/D-moniakPatches/releases/tag/v1.74.0-dev.2)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;**520 total patches** (32 tested & functional • 488 experimental)
 
 ---
 
@@ -142,8 +142,8 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 
 **🎯 Supported versions:**
 
-| 3.0.323 |
-| :---: |
+| 3.0.323 | 3.0.322 |
+| :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -159,8 +159,8 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 
 **🎯 Supported versions:**
 
-| 3.0.323 |
-| :---: |
+| 3.0.323 | 3.0.322 |
+| :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -223,7 +223,7 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 </details>
 
 <details open>
-<summary>📦 Moises&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<summary>📦 Moises&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
 
 **🎯 Supported versions:**
@@ -233,6 +233,7 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
+| [High Quality Audio Export and Audio Tools - Moises](#high-quality-audio-export-and-audio-tools-moises) | Bypasses client-side audio bitrate export caps (enabling 320kbps MP3 and WAV export options) and unlocks unlimited audio pitch shift, tempo changes, Smart Metronome, and chord detection in Moises (v2.72.0 recommended). |
 | [Unlock Premium and Pro Features - Moises](#unlock-premium-and-pro-features-moises) | Bypasses Google Play PairIP anti-tamper signature checks, hooks RevenueCat EntitlementInfo, Google Play BillingClient, and Moises v2.72.0 User/Subscription models to unlock client-side Pro features, bypass startup crash, and eliminate paywalls. |
 
 </details>
@@ -259,8 +260,8 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 
 **🎯 Supported versions:**
 
-| 3.0.323 |
-| :---: |
+| 3.0.323 | 3.0.322 |
+| :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -276,8 +277,8 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 
 **🎯 Supported versions:**
 
-| 3.0.323 |
-| :---: |
+| 3.0.323 | 3.0.322 |
+| :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -2332,7 +2333,7 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 </details>
 
 <details open>
-<summary>📦 VLC&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<summary>📦 VLC&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
 
 **🎯 Supported versions:**
@@ -2342,6 +2343,9 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
+| [200% Volume Boost & Audio Gain - VLC (Experimental)](#200-volume-boost-audio-gain-vlc-experimental) | ⚠️ [Experimental / Untested] Unlocks 200% volume amplification (software preamp gain up to +12dB) for low-volume videos/audio and prevents volume ducking on notifications. |
+| [Background Playback & Universal PIP - VLC (Experimental)](#background-playback-universal-pip-vlc-experimental) | ⚠️ [Experimental / Untested] Forces background audio playback and automatic Picture-in-Picture (PIP) for all videos and audio streams when switching apps or minimizing VLC. |
+| [Pure AMOLED Dark Theme & Declutter - VLC (Experimental)](#pure-amoled-dark-theme-declutter-vlc-experimental) | ⚠️ [Experimental / Untested] Forces a pitch-black AMOLED dark theme, hides tips and audio/video discovery clutter across the VLC player UI. |
 | [Seek Buttons in Picture-in-Picture - VLC (Experimental)](#seek-buttons-in-picture-in-picture-vlc-experimental) | Adds -10s / +10s buttons to the Picture-in-Picture window of VLC so playback can be scrubbed without leaving PiP. Android does not expose a system seek bar inside PiP, so the seek controls are provided as two PiP RemoteActions that reuse VLC's existing remote-seek command. |
 
 </details>

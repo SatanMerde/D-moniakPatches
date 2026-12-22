@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-22T16:21:47",
-  "description": "## [1.74.0-dev.1](https://github.com/SatanMerde/D-moniakPatches/compare/v1.73.1...v1.74.0-dev.1) (2026-12-22)\n\n### 🐛 Bug Fixes\n\n* **moises,claude,catalog:** fix moises pairip crash, claude login and catalog app targets ([cbb9fb6](https://github.com/SatanMerde/D-moniakPatches/commit/cbb9fb6a4727057ed25ecf01f66fb1eca4694600))\n* **patches:** move unapproved patches to experimental category and fix shroomid crash ([9b5de91](https://github.com/SatanMerde/D-moniakPatches/commit/9b5de9162c660f7ea3942065da4778424f53b27c))\n\n### ✨ New Features\n\n* **hotstar:** add live sports scte and sgai ad blocking ([8b67ac1](https://github.com/SatanMerde/D-moniakPatches/commit/8b67ac15b020d785275f26c689672d73426168c5))\n* **patches:** add bandlab, manabox, protonmail, shazam, showly, vlc patches and catalog updates ([9d26436](https://github.com/SatanMerde/D-moniakPatches/commit/9d264369c80328b0793cd13b8425a465d55a8924))",
-  "download_url": "https://github.com/SatanMerde/D-moniakPatches/releases/download/v1.74.0-dev.1/patches-1.74.0-dev.1.mpp",
+  "created_at": "2026-12-22T21:13:14",
+  "description": "## [1.74.0-dev.2](https://github.com/SatanMerde/D-moniakPatches/compare/v1.74.0-dev.1...v1.74.0-dev.2) (2026-12-22)\n\n### 🐛 Bug Fixes\n\n* **fctv:** hook bottom shade with obfuscated field names and extend targets to 3.0.322 ([4b51be7](https://github.com/SatanMerde/D-moniakPatches/commit/4b51be7a2fbcb6f8f36d3fa35bd57724924956a7))\n* **moises,claude,catalog:** fix moises pairip crash, claude login and catalog app targets ([82d89d1](https://github.com/SatanMerde/D-moniakPatches/commit/82d89d1a1ec2be246bca198ccef3c7280d0813fa))\n\n### ✨ New Features\n\n* **hotstar:** add live sports scte and sgai ad blocking ([14fb89f](https://github.com/SatanMerde/D-moniakPatches/commit/14fb89fa69ccf730922f1bb84cce2ce1dce91711))\n* initialize dev repository with automated push releases ([936c834](https://github.com/SatanMerde/D-moniakPatches/commit/936c8347133b7c6e2789558f474039f4d962d61d))",
+  "download_url": "https://github.com/SatanMerde/D-moniakPatches/releases/download/v1.74.0-dev.2/patches-1.74.0-dev.2.mpp",
   "signature_download_url": "",
-  "version": "1.74.0-dev.1"
+  "version": "1.74.0-dev.2"
 }

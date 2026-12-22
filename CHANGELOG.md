@@ -1,3 +1,15 @@
+## [1.74.0-dev.2](https://github.com/SatanMerde/D-moniakPatches/compare/v1.74.0-dev.1...v1.74.0-dev.2) (2026-12-22)
+
+### 🐛 Bug Fixes
+
+* **fctv:** hook bottom shade with obfuscated field names and extend targets to 3.0.322 ([4b51be7](https://github.com/SatanMerde/D-moniakPatches/commit/4b51be7a2fbcb6f8f36d3fa35bd57724924956a7))
+* **moises,claude,catalog:** fix moises pairip crash, claude login and catalog app targets ([82d89d1](https://github.com/SatanMerde/D-moniakPatches/commit/82d89d1a1ec2be246bca198ccef3c7280d0813fa))
+
+### ✨ New Features
+
+* **hotstar:** add live sports scte and sgai ad blocking ([14fb89f](https://github.com/SatanMerde/D-moniakPatches/commit/14fb89fa69ccf730922f1bb84cce2ce1dce91711))
+* initialize dev repository with automated push releases ([936c834](https://github.com/SatanMerde/D-moniakPatches/commit/936c8347133b7c6e2789558f474039f4d962d61d))
+
 ## [1.74.0-dev.1](https://github.com/SatanMerde/D-moniakPatches/compare/v1.73.1...v1.74.0-dev.1) (2026-12-22)
 
 ### 🐛 Bug Fixes

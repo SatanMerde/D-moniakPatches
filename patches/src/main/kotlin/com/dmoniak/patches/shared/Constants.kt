@@ -163,6 +163,7 @@ object Constants {
         description = "Shazam: Identify & Discover Music by Apple Inc. / Shazam",
         appIconColor = 0x0088FF,
         targets = listOf(
+            AppTarget("17.3.0-261203", isExperimental = true),
             AppTarget("16.67.0"),
             AppTarget("16.63.0-261008")
         )
@@ -256,7 +257,7 @@ object Constants {
         name = "Proton Mail",
         description = "Proton Mail: Encrypted Email by Proton AG",
         appIconColor = 0x6D4AFF,
-        targets = listOf(AppTarget("4.1.20", isExperimental = true))
+        targets = listOf(AppTarget("7.12.14", isExperimental = true), AppTarget("4.1.20", isExperimental = true))
     )
 
     val COMPATIBILITY_PROTON_PASS = Compatibility(
@@ -264,7 +265,7 @@ object Constants {
         name = "Proton Pass",
         description = "Proton Pass: Password Manager by Proton AG",
         appIconColor = 0x6D4AFF,
-        targets = listOf(AppTarget("1.24.4", isExperimental = true))
+        targets = listOf(AppTarget("1.43.0", isExperimental = true), AppTarget("1.24.4", isExperimental = true))
     )
 
     val COMPATIBILITY_TUTA_MAIL = Compatibility(
@@ -433,7 +434,7 @@ object Constants {
         name = "BandLab",
         description = "BandLab: Music Making Studio, DAW, Beat Maker & Audio Recording",
         appIconColor = 0xEE3344,
-        targets = listOf(AppTarget("11.36.1", isExperimental = true))
+        targets = listOf(AppTarget("11.36.2", isExperimental = true), AppTarget("11.36.1", isExperimental = true))
     )
 
     val COMPATIBILITY_BRAVE = Compatibility(
@@ -657,7 +658,7 @@ object Constants {
         name = "Claude",
         description = "Claude: AI Assistant by Anthropic",
         appIconColor = 0xD97706,
-        targets = listOf(AppTarget("1.261109.19"))
+        targets = listOf(AppTarget("1.261217.19"), AppTarget("1.261113.19"))
     )
 
     val COMPATIBILITY_EURIA = Compatibility(
@@ -829,11 +830,11 @@ object Constants {
     )
 
     val COMPATIBILITY_CRYPTOMATOR_FREEMIUM = Compatibility(
-        packageName = "org.cryptomator.freemium",
-        name = "Cryptomator (Freemium)",
-        description = "Cryptomator: Client-side encryption for your cloud vaults (Google Play Freemium)",
+        packageName = "org.cryptomator.lite",
+        name = "Cryptomator (Lite)",
+        description = "Cryptomator: Client-side encryption for your cloud vaults (F-Droid Lite edition)",
         appIconColor = 0x247477,
-        targets = listOf(AppTarget("2.1.0"))
+        targets = listOf(AppTarget("3.1.0"), AppTarget("2.1.0"))
     )
 
     val COMPATIBILITY_LETTERBOXD = Compatibility(
@@ -1083,6 +1084,7 @@ object Constants {
         apkFileType = ApkFileType.APKM,
         appIconColor = 0x0C203B,
         targets = listOf(
+            AppTarget("26.12.07.1"),
             AppTarget("26.04.27.10"),
             AppTarget("26.10.26.0")
         )
@@ -1107,6 +1109,14 @@ object Constants {
         name = "Showly",
         description = "Showly: Track TV Shows and Movies (Open Source Trakt Client by Michal Drabik)",
         appIconColor = 0xFF5722,
-        targets = listOf(AppTarget("3.72.0", isExperimental = true))
+        targets = listOf(AppTarget("3.73.0", isExperimental = true), AppTarget("3.72.0", isExperimental = true))
+    )
+
+    val COMPATIBILITY_MANABOX = Compatibility(
+        packageName = "skilldevs.com.manabox",
+        name = "ManaBox",
+        description = "ManaBox: Magic: The Gathering collection and deck manager",
+        appIconColor = 0x1B5E20,
+        targets = listOf(AppTarget("4.4.0", isExperimental = true))
     )
 }

@@ -3,8 +3,6 @@ name: Release
 on:
   workflow_dispatch:
   push:
-    branches:
-      - main
 
 jobs:
   release:
@@ -45,16 +43,24 @@ jobs:
       - name: Pre-fetch Gradle wrapper
         run: ./gradlew --version
 
-      # Automated release on every push in dev repository
+      # Releases are only triggered manually via workflow_dispatch on request.
       - name: Release
+        if: github.event_name == 'workflow_dispatch'
         uses: cycjimmy/semantic-release-action@v6
         id: release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Attest
-        if: steps.release.outputs.new_release_published == 'true'
+        if: github.event_name == 'workflow_dispatch' && steps.release.outputs.new_release_published == 'true'
         uses: actions/attest-build-provenance@v4
         with:
           subject-name: 'Morphe Patches ${{ steps.release.outputs.new_release_git_tag }}'
           subject-path: patches/build/libs/patches-*.mpp
+
+      # On push, only verify compilation without publishing any release.
+      - name: Verify project compiles
+        if: github.event_name != 'workflow_dispatch'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: ./gradlew :patches:buildAndroid clean --no-daemon

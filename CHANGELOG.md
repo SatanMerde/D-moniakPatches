@@ -1,15 +1,3 @@
-## [1.1.0](https://github.com/SatanMerde/D-moniakPatches-dev/compare/v1.0.0...v1.1.0) (2026-11-11)
-
-### ✨ New Features
-
-* **hotstar:** add live sports scte and sgai ad blocking ([14fb89f](https://github.com/SatanMerde/D-moniakPatches-dev/commit/14fb89fa69ccf730922f1bb84cce2ce1dce91711))
-
-## 1.0.0 (2026-11-11)
-
-### ✨ New Features
-
-* initialize dev repository with automated push releases ([936c834](https://github.com/SatanMerde/D-moniakPatches-dev/commit/936c8347133b7c6e2789558f474039f4d962d61d))
-
 ## [1.73.1](https://github.com/SatanMerde/D-moniakPatches/compare/v1.73.0...v1.73.1) (2026-11-11)
 
 ### 🐛 Bug Fixes

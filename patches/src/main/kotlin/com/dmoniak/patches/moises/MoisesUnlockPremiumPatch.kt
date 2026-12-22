@@ -2,7 +2,6 @@ package com.dmoniak.patches.moises
 
 import app.morphe.patcher.patch.BytecodePatchContext
 import app.morphe.patcher.patch.bytecodePatch
-import com.android.tools.smali.dexlib2.AccessFlags
 import com.dmoniak.patches.shared.BillingHookHelper.executeGooglePlayBillingBypass
 import com.dmoniak.patches.shared.Constants.COMPATIBILITY_MOISES
 import com.dmoniak.patches.shared.replaceMethod
@@ -99,8 +98,8 @@ fun BytecodePatchContext.executeMoisesUnlockPremiumLogic(logger: Logger) {
                 }
             }
 
-            // 1. Hook Moises User data models (v2.72.0: ai.moises.data.user.model.User, legacy: ai.moises.data.model.User)
-            if (type == "Lai/moises/data/user/model/User;" || type == "Lai/moises/data/model/User;") {
+            // 1. Hook Moises User data model (v2.72.0: ai.moises.data.user.model.User)
+            if (type == "Lai/moises/data/user/model/User;") {
                 for (method in classDef.methods.toList()) {
                     val mName = method.name
                     val retType = method.returnType
@@ -122,7 +121,7 @@ fun BytecodePatchContext.executeMoisesUnlockPremiumLogic(logger: Logger) {
                         }
                     }
 
-                    if ((mName == "isSubscriptionActive" || mName == "q") && retType == "Ljava/lang/Boolean;") {
+                    if (mName == "isSubscriptionActive" && retType == "Ljava/lang/Boolean;") {
                         try {
                             mutableClass.replaceMethod(
                                 method,
@@ -185,8 +184,8 @@ fun BytecodePatchContext.executeMoisesUnlockPremiumLogic(logger: Logger) {
                 }
             }
 
-            // 3. Hook UserFeatureFlags (v2.72.0 and legacy)
-            if (type == "Lai/moises/data/user/model/UserFeatureFlags;" || type == "Lai/moises/data/model/UserFeatureFlags;") {
+            // 3. Hook UserFeatureFlags (v2.72.0)
+            if (type == "Lai/moises/data/user/model/UserFeatureFlags;") {
                 for (method in classDef.methods.toList()) {
                     val mName = method.name
                     val retType = method.returnType
@@ -194,9 +193,7 @@ fun BytecodePatchContext.executeMoisesUnlockPremiumLogic(logger: Logger) {
                     if (retType == "Z" && (
                         mName == "getSlowerProcessingTime" ||
                         mName == "getTrialOnMobile" ||
-                        mName == "getUploadsTemporarilyUnavailable" ||
-                        mName == "a" ||
-                        mName == "b"
+                        mName == "getUploadsTemporarilyUnavailable"
                     )) {
                         try {
                             mutableClass.replaceMethod(
@@ -255,75 +252,6 @@ fun BytecodePatchContext.executeMoisesUnlockPremiumLogic(logger: Logger) {
                             logger.info("[Moises Pro] Hooked RevenueCat DefaultSignatureVerifier.verify -> true")
                         } catch (e: Exception) {
                             logger.fine("[Moises Pro] Failed DefaultSignatureVerifier.verify: ${e.message}")
-                        }
-                    }
-                }
-            }
-
-            // 5. Generic targeted subscription and pro status getters across Moises domain
-            if (tl.contains("ai/moises")) {
-                for (method in classDef.methods.toList()) {
-                    if (method.implementation == null) continue
-                    val isStatic = AccessFlags.STATIC.isSet(method.accessFlags)
-                    val mName = method.name.lowercase()
-                    val retType = method.returnType
-                    val pTypes = method.parameterTypes
-
-                    if (!isStatic && pTypes.isEmpty() && retType == "Z") {
-                        if (
-                            mName == "ispro" ||
-                            mName == "ispremium" ||
-                            mName == "issubscribed" ||
-                            mName == "hasproaccess" ||
-                            mName == "haspremiumaccess" ||
-                            mName == "canuseprofeature" ||
-                            mName == "canaccesspro" ||
-                            mName == "isproactive" ||
-                            mName == "isvalidsubscription" ||
-                            mName == "hasactivesubscription" ||
-                            mName == "issubscriptionactive" ||
-                            mName == "ispaid"
-                        ) {
-                            try {
-                                mutableClass.replaceMethod(
-                                    method,
-                                    registerCount = 2,
-                                    smaliCode = """
-                                        const/4 v0, 0x1
-                                        return v0
-                                    """.trimIndent(),
-                                )
-                                hookedMethods++
-                                logger.info("[Moises Pro] Hooked boolean ${classDef.type}->${method.name} -> true")
-                            } catch (e: Exception) {
-                                logger.fine("[Moises Pro] Failed ${method.name}: ${e.message}")
-                            }
-                        }
-                    }
-
-                    if (!isStatic && pTypes.isEmpty() && retType == "Ljava/lang/Boolean;") {
-                        if (
-                            mName == "ispro" ||
-                            mName == "ispremium" ||
-                            mName == "issubscribed" ||
-                            mName == "hasproaccess" ||
-                            mName == "haspremiumaccess" ||
-                            mName == "issubscriptionactive"
-                        ) {
-                            try {
-                                mutableClass.replaceMethod(
-                                    method,
-                                    registerCount = 2,
-                                    smaliCode = """
-                                        sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-                                        return-object v0
-                                    """.trimIndent(),
-                                )
-                                hookedMethods++
-                                logger.info("[Moises Pro] Hooked Boolean ${classDef.type}->${method.name} -> Boolean.TRUE")
-                            } catch (e: Exception) {
-                                logger.fine("[Moises Pro] Failed ${method.name}: ${e.message}")
-                            }
                         }
                     }
                 }

@@ -9,31 +9,31 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SatanMerde/D-moniakPatches-dev/stargazers">
-    <img src="https://img.shields.io/github/stars/SatanMerde/D-moniakPatches-dev?style=for-the-badge&logo=github&color=EAC54F" alt="GitHub Stars">
+  <a href="https://github.com/SatanMerde/D-moniakPatches/stargazers">
+    <img src="https://img.shields.io/github/stars/SatanMerde/D-moniakPatches?style=for-the-badge&logo=github&color=EAC54F" alt="GitHub Stars">
   </a>
   <a href="#-patches-list">
-    <img src="https://img.shields.io/badge/Patches-513-8A2BE2?style=for-the-badge&logo=android&logoColor=white" alt="Total Patches">
+    <img src="https://img.shields.io/badge/Patches-512-8A2BE2?style=for-the-badge&logo=android&logoColor=white" alt="Total Patches">
   </a>
   <a href="#-tested--functional-patches">
     <img src="https://img.shields.io/badge/Functional-32-00C853?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Functional Patches">
   </a>
   <a href="#-experimental-patches-vibe-coded">
-    <img src="https://img.shields.io/badge/Experimental-481-FFA000?style=for-the-badge&logo=probot&logoColor=white" alt="Experimental Patches">
+    <img src="https://img.shields.io/badge/Experimental-480-FFA000?style=for-the-badge&logo=probot&logoColor=white" alt="Experimental Patches">
   </a>
   <a href="#-patches-list">
-    <img src="https://img.shields.io/badge/Supported_Apps-132-3388FF?style=for-the-badge&logo=googleplay&logoColor=white" alt="Supported Apps">
+    <img src="https://img.shields.io/badge/Supported_Apps-133-3388FF?style=for-the-badge&logo=googleplay&logoColor=white" alt="Supported Apps">
   </a>
-  <a href="https://github.com/SatanMerde/D-moniakPatches-dev/releases/latest">
-    <img src="https://img.shields.io/github/v/release/SatanMerde/D-moniakPatches-dev?style=for-the-badge&logo=github&color=blueviolet" alt="Latest Release">
+  <a href="https://github.com/SatanMerde/D-moniakPatches/releases/latest">
+    <img src="https://img.shields.io/github/v/release/SatanMerde/D-moniakPatches?style=for-the-badge&logo=github&color=blueviolet" alt="Latest Release">
   </a>
-  <a href="https://github.com/SatanMerde/D-moniakPatches-dev/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/SatanMerde/D-moniakPatches-dev?style=for-the-badge&color=brightgreen" alt="License">
+  <a href="https://github.com/SatanMerde/D-moniakPatches/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/SatanMerde/D-moniakPatches?style=for-the-badge&color=brightgreen" alt="License">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://morphe.software/add-source?github=SatanMerde/D-moniakPatches-dev">
+  <a href="https://morphe.software/add-source?github=SatanMerde/D-moniakPatches">
     <img src="https://img.shields.io/badge/Morphe_Manager-Add_Source-007ACC?style=for-the-badge&logo=android" alt="Add Source to Morphe Manager">
   </a>
   &nbsp;
@@ -59,21 +59,21 @@
 >
 > - 🌊 **Vibe-Coded Project:** The source code, architecture, and bytecode patches in this repository are vibe-coded for rapid innovation and experimentation. Bugs or unexpected behaviors may occur on certain app versions.
 > - 🧪 **Experimental Status & Very High Failure Rate:** Most patches marked `(Experimental)` have **not been tested on real physical devices**. **The chances that they do not work (remain inactive or have no effect) are very high** due to code obfuscation (ProGuard/R8) and server-side subscription validation.
-> - ✅ **Tested an Experimental Patch and it Works?** If you tested an experimental patch and confirmed that it works on your device or emulator, **[submit a validation report on GitHub](https://github.com/SatanMerde/D-moniakPatches-dev/issues/new?template=patch_validation.yml)**! It will be verified and promoted to the **Tested & Functional** table in the next release.
-> - 🙋‍♂️ **Request a Patch to Work in the Next Update:** If you want a specific experimental patch to actually work, you can **[submit a request on GitHub](https://github.com/SatanMerde/D-moniakPatches-dev/issues/new?template=patch_request.yml)**! The APK will be thoroughly reverse-engineered to make the patch fully operational in the next release.
+> - ✅ **Tested an Experimental Patch and it Works?** If you tested an experimental patch and confirmed that it works on your device or emulator, **[submit a validation report on GitHub](https://github.com/SatanMerde/D-moniakPatches/issues/new?template=patch_validation.yml)**! It will be verified and promoted to the **Tested & Functional** table in the next release.
+> - 🙋‍♂️ **Request a Patch to Work in the Next Update:** If you want a specific experimental patch to actually work, you can **[submit a request on GitHub](https://github.com/SatanMerde/D-moniakPatches/issues/new?template=patch_request.yml)**! The APK will be thoroughly reverse-engineered to make the patch fully operational in the next release.
 > - ⚠️ **Ban Risk & Terms of Service:** Modifying third-party applications may violate terms of service and lead to account penalties, restrictions, or bans. Use strictly at your own risk.
 > - ⚖️ **No Liability & Educational Purpose:** This repository is provided **strictly for educational and software security research purposes**. The author and contributors accept no responsibility for misuse, data loss, or account sanctions.
-> - 🐛 **Bug Reports:** If a patch crashes or throws errors, please open a ticket on [GitHub Issues](https://github.com/SatanMerde/D-moniakPatches-dev/issues/new?template=bug_report.yml).
+> - 🐛 **Bug Reports:** If a patch crashes or throws errors, please open a ticket on [GitHub Issues](https://github.com/SatanMerde/D-moniakPatches/issues/new?template=bug_report.yml).
 
 ---
 
 ### 📲 How to Use in Morphe Manager
 
-👉 **[Add D-moniak Patches to Morphe Manager (1-Click)](https://morphe.software/add-source?github=SatanMerde/D-moniakPatches-dev)**
+👉 **[Add D-moniak Patches to Morphe Manager (1-Click)](https://morphe.software/add-source?github=SatanMerde/D-moniakPatches)**
 
 1. Open **Morphe Manager**.
 2. Navigate to **Settings** > **Patch Sources**.
-3. Add source: `SatanMerde/D-moniakPatches-dev`.
+3. Add source: `SatanMerde/D-moniakPatches`.
 4. Select your app or game (e.g. `com.ubisoft.hungrysharkworld`, **Beach Buggy Racing**, etc.).
 5. Check the desired patches.
 6. Tap **Patch** and install the modified APK.
@@ -84,16 +84,16 @@
 
 Experiencing an issue, want an experimental patch to work, or tested an experimental patch and confirmed it works?
 
-- 🐛 **[Report a Bug or Issue](https://github.com/SatanMerde/D-moniakPatches-dev/issues/new?template=bug_report.yml)**: if a patch crashes the application or throws errors.
-- ✅ **[Validate an Experimental Patch](https://github.com/SatanMerde/D-moniakPatches-dev/issues/new?template=patch_validation.yml)**: Tested an experimental patch and it works? **Report it here** (device model, app version, confirmation) so we can promote it to **Tested & Functional**!
-- ✨ **[Request a Patch or Make it Functional](https://github.com/SatanMerde/D-moniakPatches-dev/issues/new?template=patch_request.yml)**: Experimental patches have a very high chance of not working out of the box. **Submit a request here** so we can reverse-engineer the APK and make it 100% functional for the next update!
+- 🐛 **[Report a Bug or Issue](https://github.com/SatanMerde/D-moniakPatches/issues/new?template=bug_report.yml)**: if a patch crashes the application or throws errors.
+- ✅ **[Validate an Experimental Patch](https://github.com/SatanMerde/D-moniakPatches/issues/new?template=patch_validation.yml)**: Tested an experimental patch and it works? **Report it here** (device model, app version, confirmation) so we can promote it to **Tested & Functional**!
+- ✨ **[Request a Patch or Make it Functional](https://github.com/SatanMerde/D-moniakPatches/issues/new?template=patch_request.yml)**: Experimental patches have a very high chance of not working out of the box. **Submit a request here** so we can reverse-engineer the APK and make it 100% functional for the next update!
 
 ---
 
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.1.0](https://github.com/SatanMerde/D-moniakPatches-dev/releases/tag/v1.1.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;**513 total patches** (32 tested & functional • 481 experimental)
+> **[v1.73.2](https://github.com/SatanMerde/D-moniakPatches/releases/tag/v1.73.2)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;**512 total patches** (32 tested & functional • 480 experimental)
 
 ---
 
@@ -113,14 +113,14 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
-| [Allow Screenshots & Screen Recording - Cryptomator](#allow-screenshots-screen-recording-cryptomator) | Disables Android FLAG_SECURE window protection in Cryptomator, allowing screenshots, screen recordings, and vault previews in the recent tasks overview. |
+| [Allow Screenshots and Screen Recording - Cryptomator](#allow-screenshots-and-screen-recording-cryptomator) | Disables Android FLAG_SECURE window protection in Cryptomator, allowing screenshots, screen recordings, and vault previews in the recent tasks overview. |
 | [Pure AMOLED Dark Theme - Cryptomator](#pure-amoled-dark-theme-cryptomator) | Enforces dark mode and pure pitch black #000000 surfaces across Cryptomator's vault explorer, settings, and dialogs for maximum OLED battery savings. |
-| [Unlock Full Version & Permanent License - Cryptomator](#unlock-full-version-permanent-license-cryptomator) | Unlocks full version capabilities, bypasses 30-day trial expiration, suppresses license check warnings, and unlocks full read/write vault management across all Cryptomator variants. |
+| [Unlock Full Version and Permanent License - Cryptomator](#unlock-full-version-and-permanent-license-cryptomator) | Unlocks full version capabilities, bypasses 30-day trial expiration, suppresses license check warnings, and unlocks full read/write vault management across all Cryptomator variants. |
 
 </details>
 
 <details open>
-<summary>📦 Cryptomator (Freemium)&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
+<summary>📦 Cryptomator (Lite)&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
 
 **🎯 Supported versions:**
@@ -130,9 +130,9 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
-| [Allow Screenshots & Screen Recording - Cryptomator](#allow-screenshots-screen-recording-cryptomator) | Disables Android FLAG_SECURE window protection in Cryptomator, allowing screenshots, screen recordings, and vault previews in the recent tasks overview. |
+| [Allow Screenshots and Screen Recording - Cryptomator](#allow-screenshots-and-screen-recording-cryptomator) | Disables Android FLAG_SECURE window protection in Cryptomator, allowing screenshots, screen recordings, and vault previews in the recent tasks overview. |
 | [Pure AMOLED Dark Theme - Cryptomator](#pure-amoled-dark-theme-cryptomator) | Enforces dark mode and pure pitch black #000000 surfaces across Cryptomator's vault explorer, settings, and dialogs for maximum OLED battery savings. |
-| [Unlock Full Version & Permanent License - Cryptomator](#unlock-full-version-permanent-license-cryptomator) | Unlocks full version capabilities, bypasses 30-day trial expiration, suppresses license check warnings, and unlocks full read/write vault management across all Cryptomator variants. |
+| [Unlock Full Version and Permanent License - Cryptomator](#unlock-full-version-and-permanent-license-cryptomator) | Unlocks full version capabilities, bypasses 30-day trial expiration, suppresses license check warnings, and unlocks full read/write vault management across all Cryptomator variants. |
 
 </details>
 
@@ -233,8 +233,8 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
-| [High Quality Audio Export & Audio Tools - Moises](#high-quality-audio-export-audio-tools-moises) | Bypasses client-side audio bitrate export caps (enabling 320kbps MP3 and WAV export options) and unlocks unlimited audio pitch shift, tempo changes, Smart Metronome, and chord detection in Moises (v2.72.0 recommended). |
-| [Unlock Premium & Pro Features - Moises](#unlock-premium-pro-features-moises) | Hooks Google Play BillingClient, RevenueCat EntitlementInfo, and subscription data models in Moises (v2.72.0 recommended) to unlock client-side Pro features, bypass startup upgrade paywalls, Smart Metronome, chord detection, and pitch/speed controls. |
+| [High Quality Audio Export and Audio Tools - Moises](#high-quality-audio-export-and-audio-tools-moises) | Bypasses client-side audio bitrate export caps (enabling 320kbps MP3 and WAV export options) and unlocks unlimited audio pitch shift, tempo changes, Smart Metronome, and chord detection in Moises (v2.72.0 recommended). |
+| [Unlock Premium and Pro Features - Moises](#unlock-premium-and-pro-features-moises) | Bypasses Google Play PairIP anti-tamper signature checks, hooks RevenueCat EntitlementInfo, Google Play BillingClient, and Moises v2.72.0 User/Subscription models to unlock client-side Pro features, bypass startup crash, and eliminate paywalls. |
 
 </details>
 
@@ -294,8 +294,8 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 
 **🎯 Supported versions:**
 
-| 16.63.0-261008 |
-| :---: |
+| 16.67.0 | 16.63.0-261008 |
+| :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -307,6 +307,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Undercover&nbsp;&nbsp;•&nbsp;&nbsp;6 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;5.2.0 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -323,6 +328,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Virtual Master&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;3.1.20 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Ad-Free & Clean Environment - Virtual Master](#ad-free-clean-environment-virtual-master) | Strips all boot interstitials, launcher advertisements, app clone promotion banners, and telemetry popups from Virtual Master by hooking internal AdMob wrappers and ad containers. |
@@ -333,6 +343,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Virtual Master (Alt)&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;3.1.20 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -356,6 +371,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 AllTrails&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;18.15.0 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Unlock 3D Maps & Off-Route Alerts - AllTrails (Experimental)](#unlock-3d-maps-off-route-alerts-alltrails-experimental) | Unlocks 3D trail maps, real-time off-route audio and wrong-turn notifications, and environmental weather overlays in AllTrails. |
@@ -366,6 +386,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Alto's Adventure&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.8.18 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -378,6 +403,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Angry Birds Classic&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;2.84.0 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -392,6 +422,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 AutoZen&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;2.4.9 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Unlock Lifetime Premium & Ad-Free - AutoZen (Experimental)](#unlock-lifetime-premium-ad-free-autozen-experimental) | ⚠️ [Experimental / Untested] Removes in-car banner ads, unlocks lifetime premium car dashboard navigation, custom speed cameras alerts, and weather radar overlays in AutoZen. |
@@ -401,6 +436,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 BandLab&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;11.36.1 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -412,6 +452,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Beach Buggy Racing&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;2026.08.10 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -426,6 +471,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Bitwarden&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;2026.10.1 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [AMOLED Pure Black Theme - Bitwarden (Experimental)](#amoled-pure-black-theme-bitwarden-experimental) | ⚠️ [Experimental / Untested] Forces deep AMOLED pure black backgrounds across Bitwarden's vault interface, reducing OLED power draw and eye strain. |
@@ -439,6 +489,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 BlockerHero&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;2.0.26 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Unlock Premium Custom Blocklists - BlockerHero (Experimental)](#unlock-premium-custom-blocklists-blockerhero-experimental) | ⚠️ [Experimental / Untested] Hooks Google Play Billing to unlock client-side Premium features in BlockerHero, enabling custom URL keywords, strict uninstall protection, and unlimited app locks. |
@@ -448,6 +503,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Brave Browser&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.71.123 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -462,6 +522,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Bumble&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;5.399.1 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Ad-Free & Clean Dating Interface - Bumble (Experimental)](#ad-free-clean-dating-interface-bumble-experimental) | ⚠️ [Experimental / Untested] Neutralizes sponsored swipe profiles, bottom banner ads, and suppresses repetitive Bumble Premium / Boost upgrade popups across swipe decks. |
@@ -471,6 +536,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Busuu&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;33.1.0 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -482,6 +552,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 CamScanner&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;6.78.0.261108 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Block Ads & Declutter UI - CamScanner (Experimental)](#block-ads-declutter-ui-camscanner-experimental) | ⚠️ [Experimental / Untested] Strips post-export full-screen video ads, home feed banner promotions, and upgrade popups in CamScanner. |
@@ -492,6 +567,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Canva&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;2.296.0 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -507,6 +587,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 CapCut&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;13.0.0 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Bypass Integrity & Update Dialog - CapCut (Experimental)](#bypass-integrity-update-dialog-capcut-experimental) | ⚠️ [Experimental / Untested] Bypasses CapCut tamper detection, security advisory notice, and force update popups. |
@@ -518,6 +603,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 CapCut (Alt)&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;13.0.0 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -531,6 +621,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 ChatGPT&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.2026.312 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [AMOLED Dark Theme & Declutter - ChatGPT (Experimental)](#amoled-dark-theme-declutter-chatgpt-experimental) | ⚠️ [Experimental / Untested] Injects pure pitch black (#000000) for OLED screens in ChatGPT conversations and hides 'Upgrade to ChatGPT Plus' marketing banners. |
@@ -542,6 +637,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Chess.com&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;4.7.13 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -555,16 +655,16 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 
 **🎯 Supported versions:**
 
-| 1.261109.19 |
+| 1.261113.19 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [AMOLED Dark Theme - Claude AI (Experimental)](#amoled-dark-theme-claude-ai-experimental) | Forces deep AMOLED pure black theme for Claude AI, optimizing contrast and reducing battery consumption on OLED displays. |
 | [Bypass Input Length & Upload Limits - Claude AI (Experimental)](#bypass-input-length-upload-limits-claude-ai-experimental) | Removes client-side message input text length truncation and allows pasting massive codebases or prompts without mobile UI lag in Claude AI. |
-| [Bypass Play Integrity & Installer Check - Claude AI (Experimental)](#bypass-play-integrity-installer-check-claude-ai-experimental) | Spoofs Google Play Store (com.android.vending) installation source and neutralizes client-side Play Integrity attestation during sign-in and session initialization. |
 | [Disable Telemetry & Tracking - Claude AI (Experimental)](#disable-telemetry-tracking-claude-ai-experimental) | Disables client-side analytical telemetry, performance metrics reporting, and tracker SDK calls in Claude AI. |
 | [Export Full Chat & Copy Markdown - Claude AI (Experimental)](#export-full-chat-copy-markdown-claude-ai-experimental) | Enables full conversation history export to Markdown, copying entire discussion threads with intact code blocks directly to clipboard in Claude AI. |
+| [Play Integrity Diagnostic - Claude AI (Experimental)](#play-integrity-diagnostic-claude-ai-experimental) | Diagnostic patch for Claude sign-in failures. Play Integrity attestation and subscription entitlement are validated on Anthropic servers, so no client-side return-value hook can restore sign-in on a modified APK. The patch reports which guessed targets are missing and applies no hooks on current builds. |
 
 </details>
 
@@ -587,6 +687,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Cronometer&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;4.17.2 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Ad-Free & Gold Features - Cronometer (Experimental)](#ad-free-gold-features-cronometer-experimental) | ⚠️ [Experimental / Untested] Removes in-app banner ads, diary promotional banners, and hooks client-side Gold membership status for target scheduler and nutrition charts in Cronometer. |
@@ -596,6 +701,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Crossy Road&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;5.1.0 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -608,6 +718,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Cut the Rope&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;3.58.0 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Block Ads & Video Interruptions - Cut the Rope (Experimental)](#block-ads-video-interruptions-cut-the-rope-experimental) | ⚠️ [Experimental / Untested] Strips interstitial video ads between levels, bottom banners, and promotional nag screens in Cut the Rope. |
@@ -619,6 +734,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Dan The Man&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.11.45 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -650,6 +770,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Doodle Jump&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;3.11.37 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Block Ads & Video Interruptions - Doodle Jump (Experimental)](#block-ads-video-interruptions-doodle-jump-experimental) | ⚠️ [Experimental / Untested] Strips post-game-over interstitials, bottom banner ads, and popup promotions in Doodle Jump. |
@@ -660,6 +785,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Duolingo&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;6.63.0 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -672,6 +802,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Euria&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;26.45 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -686,6 +821,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Firefox&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;132.0.2 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Disable Telemetry & Pocket Stories - Firefox (Experimental)](#disable-telemetry-pocket-stories-firefox-experimental) | ⚠️ [Experimental / Untested] Completely disables Mozilla telemetry, Glean analytics, sponsored Pocket stories, and sponsored search shortcuts on Firefox mobile. |
@@ -698,6 +838,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Flightradar24&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;10.5.1 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Block Ads & Map Banners - Flightradar24 (Experimental)](#block-ads-map-banners-flightradar24-experimental) | ⚠️ [Experimental / Untested] Strips bottom map banner ads, interstitial aircraft viewing promos, and full-screen ads in Flightradar24. |
@@ -708,6 +853,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Fossify Phone&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.4.1 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -720,6 +870,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 FotMob&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;206.11545.20261108 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Unlock FotMob+ & Ad-Free - FotMob (Experimental)](#unlock-fotmob-ad-free-fotmob-experimental) | Enables FotMob+ membership, removes banner and fullscreen advertisements, and unlocks live match notifications and priority updates in FotMob. |
@@ -729,6 +884,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Free Fire&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.108.1 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -740,6 +900,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Free Fire MAX&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;2.108.1 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Free Fire MAX 120 FPS & Device Model Spoof (Experimental)](#free-fire-max-120-fps-device-model-spoof-experimental) | ⚠️ [Experimental / Online Ban Risk] Unlocks the 120 FPS / High Refresh Rate option in Free Fire MAX by spoofing a supported gaming device model (ASUS ROG Phone 8 Pro / ASUS_AI2401) and forcing the window display refresh rate to 120Hz. |
@@ -749,6 +914,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Fruit Ninja&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;3.83.0 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -761,6 +931,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Genius&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;6.15.0 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Ad-Free Lyrics & Clean Reader - Genius (Experimental)](#ad-free-lyrics-clean-reader-genius-experimental) | ⚠️ [Experimental / Untested] Strips persistent bottom banner ads, video player interstitials, and cleans up promotional merch cards across Genius song lyrics and annotation screens. |
@@ -770,6 +945,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Geometry Dash&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;2.2.142 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -782,6 +962,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Goodreads&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;3.29.1 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Pure AMOLED Dark Theme & Ad-Free - Goodreads (Experimental)](#pure-amoled-dark-theme-ad-free-goodreads-experimental) | ⚠️ [Experimental / Untested] Enforces a true pitch-black #000000 AMOLED dark theme across bookshelves, reader reviews, and book details, while stripping banner advertisements in Goodreads. |
@@ -791,6 +976,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Google Drive&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;2.24.457.0 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -804,6 +994,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Google Gemini&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.0.261108 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [AMOLED Dark Theme & Declutter - Google Gemini (Experimental)](#amoled-dark-theme-declutter-google-gemini-experimental) | ⚠️ [Experimental / Untested] Injects true OLED pitch black (#000000) across Gemini chat surfaces and removes 'Try Gemini Advanced' upgrade suggestions. |
@@ -815,6 +1010,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Google Maps&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;11.161.0102 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -829,6 +1029,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Google Photos&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;7.14.0 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [AMOLED Black & Declutter - Google Photos (Experimental)](#amoled-black-declutter-google-photos-experimental) | ⚠️ [Experimental / Untested] Injects pure OLED pitch black (#000000) into gallery view and hides Google One subscription paywalls and cloud storage upgrade prompts. |
@@ -841,6 +1046,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Hevy&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;2.0.4 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -869,6 +1079,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Hill Climb Racing&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.63.1 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Bypass Rewarded Ads - Hill Climb Racing (Experimental)](#bypass-rewarded-ads-hill-climb-racing-experimental) | ⚠️ [Experimental / Untested] Strips interstitial ads, banner ads, and intrusive commercial popups in Hill Climb Racing by neutralizing mediation SDK calls. |
@@ -880,6 +1095,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Hungry Shark Evolution&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;11.8.0 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -893,6 +1113,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Hungry Shark Heroes&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.3.0 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -921,6 +1146,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 IMDb&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;9.13.0.109130200 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Ad-Free & Clean Interface - IMDb (Experimental)](#ad-free-clean-interface-imdb-experimental) | ⚠️ [Experimental / Untested] Strips banner ads, sponsored recommendation cards, interstitial popups, and video pre-roll advertisements before movie and TV show trailers in IMDb. |
@@ -930,6 +1160,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Instagram&nbsp;&nbsp;•&nbsp;&nbsp;71 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;358.0.0.45.98 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1011,6 +1246,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Jetpack Joyride&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.99.1 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Block Ads & Video Commercials - Jetpack Joyride (Experimental)](#block-ads-video-commercials-jetpack-joyride-experimental) | ⚠️ [Experimental / Untested] Strips full-screen video ads (crash interstitials), banner ads, and promotional popups in Jetpack Joyride. |
@@ -1023,6 +1263,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Letterboxd&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;3.3.0 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1053,6 +1298,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Mathway&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;6.1.1 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Ad-Free & Step-by-Step Solver - Mathway (Experimental)](#ad-free-step-by-step-solver-mathway-experimental) | ⚠️ [Experimental / Untested] Removes interstitial ads after calculating solutions, strips bottom ad banners, and hooks client-side subscription verification for step-by-step problem explanations in Mathway. |
@@ -1062,6 +1312,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Memrise&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;2026.11.04.0 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1073,6 +1328,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Microsoft SwiftKey&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;9.10.45.24 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Disable Telemetry & Clean Onboarding - Microsoft SwiftKey (Experimental)](#disable-telemetry-clean-onboarding-microsoft-swiftkey-experimental) | ⚠️ [Experimental / Untested] Disables telemetry logging, user feedback surveys, and bypasses forced Microsoft cloud account sign-in prompts on initial keyboard setup in SwiftKey. |
@@ -1083,6 +1343,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Money Manager&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;8.9.1 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Unlock Premium Features & Passcode - Money Manager (Experimental)](#unlock-premium-features-passcode-money-manager-experimental) | ⚠️ [Experimental / Untested] Removes in-app banner ads, unlocks unlimited sub-accounts/categories, biometric passcode protection, and PC manager sync in Money Manager. |
@@ -1092,6 +1357,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Moovit&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;5.166.0.1345 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1120,6 +1390,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 MX Player&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.96.4 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Ad-Free & Pure Player - MX Player (Experimental)](#ad-free-pure-player-mx-player-experimental) | ⚠️ [Experimental / Untested] Strips all banner ads on the main folder list, full-screen interstitial video ads upon pausing or exiting videos, and online OTT feed promotions by neutralizing ad SDK calls. |
@@ -1131,6 +1406,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 MyFitnessPal&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;24.45.0 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Ad-Free & Premium Nutrition - MyFitnessPal (Experimental)](#ad-free-premium-nutrition-myfitnesspal-experimental) | ⚠️ [Experimental / Untested] Removes sponsored food cards, bottom banner ads, and hooks client-side Premium subscription status for custom macronutrient goals in MyFitnessPal. |
@@ -1140,6 +1420,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Nextcloud&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;3.30.2 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1152,6 +1437,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 NokoPrint&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;5.14.0 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Ad-Free & Unlimited Printing - NokoPrint (Experimental)](#ad-free-unlimited-printing-nokoprint-experimental) | ⚠️ [Experimental / Untested] Removes interstitial ads shown when generating print spools, strips bottom ad banners, and unlocks unlimited multi-page document printing in NokoPrint. |
@@ -1162,6 +1452,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Peak&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;4.18.0 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Unlock Peak Pro - Peak Brain Training (Experimental)](#unlock-peak-pro-peak-brain-training-experimental) | ⚠️ [Experimental / Untested] Hooks Google Play Billing to bypass in-app purchase verification for Peak Pro (cognitive brain games, daily workouts, and coach training modules). |
@@ -1171,6 +1466,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Perplexity&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;2.44.0 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1201,6 +1501,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Photomath&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;8.39.0 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Ad-Free & Unlock Animated Step Solutions - Photomath (Experimental)](#ad-free-unlock-animated-step-solutions-photomath-experimental) | ⚠️ [Experimental / Untested] Blocks ads and unlocks deep step-by-step animated explanations, textbook geometry solutions, and calculation tips in Photomath. |
@@ -1229,6 +1534,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 PictureThis&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;4.2.18 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Unlock Premium & Plant Disease Diagnosis - PictureThis (Experimental)](#unlock-premium-plant-disease-diagnosis-picturethis-experimental) | ⚠️ [Experimental / Untested] Hooks Google Play Billing to bypass in-app purchase verification for PictureThis Premium (unlimited plant identifications, disease diagnosis, and care guides). |
@@ -1238,6 +1548,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Pinterest&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;12.44.0 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1250,6 +1565,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Plague Inc.&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.19.19 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1264,6 +1584,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Plague Inc. (Ndemic)&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.19.19 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Unlimited DNA Points & Fast Mutation - Plague Inc. (Experimental)](#unlimited-dna-points-fast-mutation-plague-inc-experimental) | ⚠️ [Experimental / Untested] Hooks DNA points balance getter to provide 9999 DNA points and multiplies DNA points earned on orange and red biohazard bubble pops. |
@@ -1277,6 +1602,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Plants vs. Zombies&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;3.5.4 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Block Ads & Declutter Menus - Plants vs. Zombies (Experimental)](#block-ads-declutter-menus-plants-vs-zombies-experimental) | ⚠️ [Experimental / Untested] Strips interstitial video ads, bottom banners, and promotional popups in Plants vs. Zombies. |
@@ -1289,6 +1619,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Pocket Casts&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;7.76.0 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Pure AMOLED Dark Theme & Plus Perks - Pocket Casts (Experimental)](#pure-amoled-dark-theme-plus-perks-pocket-casts-experimental) | ⚠️ [Experimental / Untested] Enforces a true #000000 AMOLED Extra Dark theme across podcast player, episode filters, and discovery feed, and unlocks client-side Plus icon customization in Pocket Casts. |
@@ -1298,6 +1633,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Poweramp&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;build-987-bundle-play |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1309,6 +1649,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Proton Drive&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.19.1 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [AMOLED Black & Declutter - Proton Drive (Experimental)](#amoled-black-declutter-proton-drive-experimental) | ⚠️ [Experimental / Untested] Injects pure OLED pitch black (#000000) into Proton Drive file vaults and hides storage quota warning banners and Proton Unlimited upgrade prompts. |
@@ -1319,6 +1664,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Proton Mail&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;4.1.20 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1332,6 +1682,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Proton Pass&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.24.4 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [AMOLED Black & Declutter - Proton Pass (Experimental)](#amoled-black-declutter-proton-pass-experimental) | ⚠️ [Experimental / Untested] Injects pure OLED pitch black (#000000) into Proton Pass vaults and hides Proton Pass Plus upgrade banners and promotional popups. |
@@ -1343,6 +1698,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Proton VPN&nbsp;&nbsp;•&nbsp;&nbsp;7 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;5.6.38.0 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1360,6 +1720,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Quizlet&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;9.22.0 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Ad-Free & Plus Features - Quizlet (Experimental)](#ad-free-plus-features-quizlet-experimental) | ⚠️ [Experimental / Untested] Removes in-app banner ads, study interruption interstitials, and hooks client-side membership verification for Quizlet Plus study features. |
@@ -1369,6 +1734,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Reddit&nbsp;&nbsp;•&nbsp;&nbsp;26 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;2026.44.0 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1405,6 +1775,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Robbery Bob&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.27.0 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Bypass Rewarded Ads - Robbery Bob (Experimental)](#bypass-rewarded-ads-robbery-bob-experimental) | ⚠️ [Experimental / Untested] Bypasses rewarded video ads in Robbery Bob for free stealth utility gadgets (wind-up noisy toys, donuts, invisibility potions) and free level continues. (Experimental - Not yet tested on device). |
@@ -1418,6 +1793,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Session&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.18.9 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [AMOLED Dark Theme - Session (Experimental)](#amoled-dark-theme-session-experimental) | ⚠️ [Experimental / Untested] Injects true OLED pitch black (#000000) into Session chat threads, community rooms, and message views to maximize battery savings. |
@@ -1430,6 +1810,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Shades: Shadow Fight Roguelike&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.4.1 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Bypass Rewarded Ads - Shades Roguelike (Experimental)](#bypass-rewarded-ads-shades-roguelike-experimental) | ⚠️ [Experimental / Untested] Bypasses rewarded video ads in Shades: Shadow Fight Roguelike for instant in-run revives (Death Defy), free perk/shade rerolls, and extra rift keys. (Experimental - Not yet tested on device). |
@@ -1441,6 +1826,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Shadow Fight 2&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;2.39.0 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1455,6 +1845,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Shadow Fight 2 Special Edition&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.0.11 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Free Shopping - SF2 Special Edition (Experimental)](#free-shopping-sf2-special-edition-experimental) | ⚠️ [Experimental / Untested] Hooks Google Play BillingClient in Shadow Fight 2 Special Edition to unlock premium weapons, armor, and gems without grinding. Note: Special Edition has no ads and unlimited energy by design. (Experimental - Not yet tested on device). |
@@ -1464,6 +1859,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Shadow Fight 3&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.38.2 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1477,10 +1877,30 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Shadow Fight 4: Arena&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.9.31 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Bypass Rewarded Ads - Shadow Fight Arena (Experimental)](#bypass-rewarded-ads-shadow-fight-arena-experimental) | ⚠️ [Experimental / Untested] Bypasses rewarded video ads in Shadow Fight 4: Arena for free roulette spins, warrior chest timer skips, and bonus hero card rewards. (Experimental - Not yet tested on device). |
 | [Free Shopping - Shadow Fight Arena (Experimental)](#free-shopping-shadow-fight-arena-experimental) | ⚠️ [Experimental / Untested] Hooks Google Play BillingClient and client-side store verification in Shadow Fight 4: Arena to simulate in-app purchases. (Experimental - Not yet tested on device). |
+
+</details>
+
+<details open>
+<summary>📦 Showly&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;3.72.0 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description |
+|----------|----------------|
+| [Unlock Premium - Showly (Experimental)](#unlock-premium-showly-experimental) | Forces the premium entitlement getter of Showly to true, unlocking supporter and premium features without a purchase. |
 
 </details>
 
@@ -1504,6 +1924,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Signal&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;7.24.2 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1533,6 +1958,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 SimpleX Chat&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;6.1.4 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1564,6 +1994,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 SoundCloud&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;2026.11.05 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Block Audio & Stream Ads - SoundCloud (Experimental)](#block-audio-stream-ads-soundcloud-experimental) | ⚠️ [Experimental / Untested] Bypasses interstitial audio ads between music tracks and removes sponsored promoted tracks from the SoundCloud audio stream by intercepting mediation SDK calls. |
@@ -1576,6 +2011,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Speedtest&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;5.5.4 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Ad-Free Speedtest by Ookla (Experimental)](#ad-free-speedtest-by-ookla-experimental) | ⚠️ [Experimental / Untested] Removes post-test video ads, top and bottom banner ads, and sponsored server promotions by neutralizing ad SDK calls. |
@@ -1587,6 +2027,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Stellarium Mobile&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.12.9 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Unlock Plus & Gaia Star Catalog - Stellarium Mobile (Experimental)](#unlock-plus-gaia-star-catalog-stellarium-mobile-experimental) | ⚠️ [Experimental / Untested] Unlocks Stellarium Plus subscription features (Gaia DR3 star catalog, full deep-sky objects, high-res planetary textures, satellite tracking) by hooking Google Play Billing and subscription verification. |
@@ -1596,6 +2041,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Stellarium Mobile (Alt)&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.12.9 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1607,6 +2057,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Strava&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;390.10 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Declutter Feed & Hide Trials - Strava (Experimental)](#declutter-feed-hide-trials-strava-experimental) | ⚠️ [Experimental / Untested] Hides persistent 'Start Free Trial' promotional banners, sponsored club challenges, and upsell carousels in the activity feed. |
@@ -1617,6 +2072,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Subway Surfers&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;3.37.0 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1630,6 +2090,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Teach Me Anatomy&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;7.3.0 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Unlock Premium 3D Models & Quizzes - Teach Me Anatomy (Experimental)](#unlock-premium-3d-models-quizzes-teach-me-anatomy-experimental) | ⚠️ [Experimental / Untested] Removes in-app banner ads, unlocks full 3D bio-digital anatomy cross-sections, clinical articles, and question bank quizzes in Teach Me Anatomy. |
@@ -1639,6 +2104,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Telegram&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;11.4.1 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1654,6 +2124,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Temple Run 2&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.114.1 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [120 FPS High Refresh Rate & Low Latency - Temple Run 2 (Experimental)](#120-fps-high-refresh-rate-low-latency-temple-run-2-experimental) | ⚠️ [Experimental / Untested] Forces 120Hz display refresh rate in Temple Run 2 by configuring WindowManager.LayoutParams.preferredRefreshRate on the game activity. |
@@ -1665,6 +2140,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 TeraBox&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;3.38.5 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1678,6 +2158,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 The Athletic&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;14.18.0 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Unlock Premium & Ad-Free - The Athletic (Experimental)](#unlock-premium-ad-free-the-athletic-experimental) | Unlocks full access to all articles, exclusive sports stories, in-depth analytical reporting, and eliminates banner and sponsored ads in The Athletic. |
@@ -1688,6 +2173,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Tidal&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;2.138.0 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Declutter Interface & Disable Upsells - Tidal (Experimental)](#declutter-interface-disable-upsells-tidal-experimental) | ⚠️ [Experimental / Untested] Strips recurring HiFi Plus subscription upgrade banners, trial extension dialogs, and declutters promotional artist spotlight carousels in Tidal. |
@@ -1697,6 +2187,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Todoist&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;11388 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1724,6 +2219,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Tumblr&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;34.8.0.10 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Block Ads & Declutter Feed - Tumblr (Experimental)](#block-ads-declutter-feed-tumblr-experimental) | ⚠️ [Experimental / Untested] Neutralizes sponsored blog posts, promoted radar items, interstitial video ads, and declutters recommendation carousels in Tumblr dashboard feeds. |
@@ -1733,6 +2233,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Turbo VPN&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;4.2.2.1 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1746,6 +2251,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Tuta Mail&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;266.241108.0 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [AMOLED Black Theme - Tuta Mail (Experimental)](#amoled-black-theme-tuta-mail-experimental) | ⚠️ [Experimental / Untested] Injects pure OLED pitch black (#000000) into Tuta Mail's inbox, message reading view, calendar, and contacts for maximum battery savings on AMOLED displays. |
@@ -1757,6 +2267,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 Twitch&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;20.7.0 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1770,6 +2285,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Vector 2&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;1.2.1 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Bypass Rewarded Ads - Vector 2 (Experimental)](#bypass-rewarded-ads-vector-2-experimental) | ⚠️ [Experimental / Untested] Bypasses rewarded video ads in Vector 2 for free protocol revives upon death and instant datacore decryption without watching ads. (Experimental - Not yet tested on device). |
@@ -1780,20 +2300,28 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 </details>
 
 <details open>
-<summary>📦 VLC&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
+<summary>📦 VLC&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;3.7.2 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
-| [200% Volume Boost & Audio Gain - VLC (Experimental)](#200-volume-boost-audio-gain-vlc-experimental) | ⚠️ [Experimental / Untested] Unlocks 200% volume amplification (software preamp gain up to +12dB) for low-volume videos/audio and prevents volume ducking on notifications. |
-| [Background Playback & Universal PIP - VLC (Experimental)](#background-playback-universal-pip-vlc-experimental) | ⚠️ [Experimental / Untested] Forces background audio playback and automatic Picture-in-Picture (PIP) for all videos and audio streams when switching apps or minimizing VLC. |
-| [Pure AMOLED Dark Theme & Declutter - VLC (Experimental)](#pure-amoled-dark-theme-declutter-vlc-experimental) | ⚠️ [Experimental / Untested] Forces a pitch-black AMOLED dark theme, hides tips and audio/video discovery clutter across the VLC player UI. |
+| [Seek Buttons in Picture-in-Picture - VLC (Experimental)](#seek-buttons-in-picture-in-picture-vlc-experimental) | Adds -10s / +10s buttons to the Picture-in-Picture window of VLC so playback can be scrubbed without leaving PiP. Android does not expose a system seek bar inside PiP, so the seek controls are provided as two PiP RemoteActions that reuse VLC's existing remote-seek command. |
 
 </details>
 
 <details open>
 <summary>📦 VPN.lat&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;2.6.2 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
@@ -1808,6 +2336,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Waze&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;5.4.0.0 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Block Zero-Speed Ads & Sponsored Pins - Waze (Experimental)](#block-zero-speed-ads-sponsored-pins-waze-experimental) | ⚠️ [Experimental / Untested] Prevents full-screen commercial banner popups from appearing when the vehicle is stopped at traffic lights or in congestion, and hides sponsored venue pins by neutralizing ad mediation SDKs. |
@@ -1820,6 +2353,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Windscribe&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;3.91.1578 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [Declutter UI & Hide Pro Upsells - Windscribe (Experimental)](#declutter-ui-hide-pro-upsells-windscribe-experimental) | ⚠️ [Experimental / Untested] Hides Pro upgrade ribbons, promotional sales alerts, and persistent upgrade banners in the main location list. |
@@ -1831,6 +2369,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <summary>📦 Windy.com&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
 
+**🎯 Supported versions:**
+
+| 🧪&nbsp;43.2.1 |
+| :---: |
+
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|
 | [120 FPS Smooth Radar Animations - Windy.com (Experimental)](#120-fps-smooth-radar-animations-windy-com-experimental) | ⚠️ [Experimental / Untested] Forces 120Hz display refresh rate and unlocks high-framerate wind particle simulations and smooth satellite weather animation layers in Windy. |
@@ -1841,6 +2384,11 @@ Experiencing an issue, want an experimental patch to work, or tested an experime
 <details open>
 <summary>📦 World Map Quiz&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
+
+**🎯 Supported versions:**
+
+| 🧪&nbsp;3.12.2 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description |
 |----------|----------------|

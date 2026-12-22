@@ -8,8 +8,8 @@ import com.dmoniak.patches.shared.replaceMethod
 import java.util.logging.Logger
 
 val claudeBypassPlayIntegrityPatch = bytecodePatch(
-    name = "Bypass Play Integrity and Installer Check - Claude AI (Experimental)",
-    description = "Spoofs Google Play Store (com.android.vending) installation source and neutralizes client-side Play Integrity attestation during sign-in and session initialization.",
+    name = "Play Integrity Diagnostic - Claude AI (Experimental)",
+    description = "Diagnostic patch for Claude sign-in failures. Play Integrity attestation and subscription entitlement are validated on Anthropic servers, so no client-side return-value hook can restore sign-in on a modified APK. The patch reports which guessed targets are missing and applies no hooks on current builds.",
 ) {
     compatibleWith(COMPATIBILITY_CLAUDE)
 
@@ -20,7 +20,7 @@ val claudeBypassPlayIntegrityPatch = bytecodePatch(
 }
 
 fun BytecodePatchContext.executeClaudeBypassPlayIntegrityLogic(logger: Logger) {
-    logger.info("Executing Bypass Play Integrity and Installer Check patch for Claude AI (com.anthropic.claude)...")
+    logger.info("Executing Play Integrity diagnostic patch for Claude AI (com.anthropic.claude)...")
     var installerHooksCount = 0
     var integrityHooksCount = 0
 
@@ -92,4 +92,15 @@ fun BytecodePatchContext.executeClaudeBypassPlayIntegrityLogic(logger: Logger) {
             "installerHooksCount=$installerHooksCount, " +
             "integrityHooksCount=$integrityHooksCount",
     )
+
+    // R8 renames every app-level method in current Claude builds, so the name based
+    // hooks above can legitimately match nothing. Say so instead of failing silently:
+    // Google backed sign-in also validates the APK signature server side, which no
+    // client-side patch can restore.
+    if (installerHooksCount == 0 && integrityHooksCount == 0) {
+        logger.warning(
+            "[Claude Integrity] No installer/attestation method matched in this build; " +
+                "the patch is a no-op here and Google sign-in failures stay server-side",
+        )
+    }
 }

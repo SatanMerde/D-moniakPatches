@@ -2,12 +2,12 @@ group = "com.dmoniak.patches"
 
 patches {
     about {
-        name = "D-moniak Patches (Dev)"
-        description = "Morphe patches (Dev Branch) - Automated releases on every commit."
-        source = "https://github.com/SatanMerde/D-moniakPatches-dev.git"
+        name = "D-moniak Patches"
+        description = "Morphe patches for educational purposes only. Vibe-coded - No liability."
+        source = "https://github.com/SatanMerde/D-moniakPatches.git"
         author = "SatanMerde"
-        contact = "https://github.com/SatanMerde/D-moniakPatches-dev"
-        website = "https://github.com/SatanMerde/D-moniakPatches-dev"
+        contact = "https://github.com/SatanMerde/D-moniakPatches"
+        website = "https://github.com/SatanMerde/D-moniakPatches"
         license = "GPLv3"
     }
 }

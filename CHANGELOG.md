@@ -1,3 +1,15 @@
+## [1.74.0-dev.1](https://github.com/SatanMerde/D-moniakPatches/compare/v1.73.1...v1.74.0-dev.1) (2026-12-22)
+
+### 🐛 Bug Fixes
+
+* **moises,claude,catalog:** fix moises pairip crash, claude login and catalog app targets ([cbb9fb6](https://github.com/SatanMerde/D-moniakPatches/commit/cbb9fb6a4727057ed25ecf01f66fb1eca4694600))
+* **patches:** move unapproved patches to experimental category and fix shroomid crash ([9b5de91](https://github.com/SatanMerde/D-moniakPatches/commit/9b5de9162c660f7ea3942065da4778424f53b27c))
+
+### ✨ New Features
+
+* **hotstar:** add live sports scte and sgai ad blocking ([8b67ac1](https://github.com/SatanMerde/D-moniakPatches/commit/8b67ac15b020d785275f26c689672d73426168c5))
+* **patches:** add bandlab, manabox, protonmail, shazam, showly, vlc patches and catalog updates ([9d26436](https://github.com/SatanMerde/D-moniakPatches/commit/9d264369c80328b0793cd13b8425a465d55a8924))
+
 ## [1.73.1](https://github.com/SatanMerde/D-moniakPatches/compare/v1.73.0...v1.73.1) (2026-11-11)
 
 ### 🐛 Bug Fixes
